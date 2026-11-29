@@ -5,7 +5,21 @@ import preguntas from "./data/preguntas.js";
 import capitulos from "./data/capitulos.js";
 import recuerdos from "./data/recuerdos.js";
 
+/* =========================
+   CELEBRACIONES ESPECIALES
+========================= */
 
+const CELEBRACION = {
+    activa: true,
+    tipo: "graduacion"
+};
+
+// Activar o desactivar la temática especial.
+if (CELEBRACION.activa) {
+    document.body.dataset.celebracion = CELEBRACION.tipo;
+} else {
+    delete document.body.dataset.celebracion;
+}
 
 const modes = {
 
