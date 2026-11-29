@@ -428,10 +428,49 @@ const mensajes = [
     },
 
     {
+        tipo: "especial",
+        fecha: 2026-11-28,
+        titulo: "Tu graduación",
+        texto: "Muchas felicidades mi cielo, xd espero estar en lo correcto con la fecha; FELICIDADES POR TU GRADUACIÓN Gabyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy, espero que haya sido un día muy lindo y especial en tu vida, recuerda que aún faltan muchos más y que debes de seguir esforzandote para ser una mujer aún más increíble de lo que ya eres, te amo Gabriela, te amo Catalina y nunca olvides que tienes a un loco de amor que siempre te apoyará esperando por vivir su vida junto a tí, te amo mucho amoor."
+    },
+    {
         tipo: "normal",
         fecha: null,
-        titulo: "",
-        texto: "."
+        titulo: "Te quiero veeeeeeer amoooor",
+        texto: "Gabyyyyyy cuándo me vas a mandar una fototta??? xd no estoy calenturiento y no es porque nada más y ya, osea que quiero verte xd, no lo tomes a mal aunque pues sí suena raro jajajajajajaja, pero la cosa es que quiero saber como eres, no importa si estás gordita o no, si estás morena o yo que sé, te amo chichona xdxd."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Te amoooo todita",
+        texto: "Te amo Gabyyyyy y ya no sé como expresarlo más jajajajajjajaa, te amo aunque capaz si seas gordita, te amo aunque capaz tengas problemas psicológicos por tu padre, te amo aunque seas mala xd, te amo con todo lo que implica amarte a tí, me enamoré de todo tu ser, aunque tú digas que no eres perfecta, para mí lo eres y mucho, te amooo."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Me mandas más fotos tuyas porfis???????????",
+        texto: "Tengo aproximadamente 2 TB y 217 GB que podrías llenar con fotos tuyas jejeje, vuélveme más adicto a tí, no importa eso jejeje, quiero más de tí Gabyyyyyyyyyyyyyy, quiero verteeeeee morenita hermosaaaaaaaa."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Tu forma de verte",
+        texto: "A veces pienso que tú misma te ves imperfecta, no sé por qué, pero pues yo sé que eres hermosa, preciosa, lindísima y tú a veces dices que no, pues estás mal xd jeje porque tú eres una mujer HERMOSA eres perfecta, universalmente única y super preciosa, jamás digas que no eres linda, eres mucho más preciosa de lo que crees."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Tu excel",
+        texto: "Al principio solo pensaba en eso como una idea y ya xd, pero luego creí que sería algo muy lindo para tí así que comencé a hacerlo, tarda mucho más de lo que creí jajajaja y disculpa por eso, lo hago bastante extenso y es más tardado y complicado, y disculpa también por tomarlo como idea secundaria mientras hago tu página, pero eres mala jajaja siempre me arruinas las sorpresas xd te amoooooooooooooooooooooooooooooooooooooooooooooooooooooo."
+    },
+
+    {
+        titulo: "Lo mandona que a veces eres",
+        texto: "Xd me encantaaaaaaaaaaaaaaas y disculpa que a veces no te haga caso xd o sí pero en un rato noouu, me gusta hablar contigo y ya es pura costumbre escribirte muchas cosas lindaaaaas o mostrarte cosas o mandarte reels xdxd, te amoooooooooooooooooooooooooooooooooo mandona, te amo mi reina hermosa."
     },
 
     {

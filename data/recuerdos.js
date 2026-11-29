@@ -262,6 +262,21 @@ const recuerdos = [
     },
 
     {
+        titulo: "Lo hermosa que te ves siempre",
+        texto: "No lo digo solo porque te veo con ojos de amor SUPREMOS, lo digo porque literalmente en cualquier foto o momento te ves hermosa, con o sin maquillaje, recién despertada, después de bañarte o no sé xd, en tu graduación o en un foto random, te ver hermosa porque lo eres, eres muy muy hermosa mi cielo lindooooooooooo."
+    },
+
+    {
+        titulo: "Lo dormilona que eres xd",
+        texto: "Aunque no me gusta mucho porque quiero hablaaaar máaaaas contigo xd, pues no sé xd al final me gusta, siento que te ves re tierna dormidita y feliz jeje, pura gatita re tierna, te amoo y descansa siempre que quieras pero recuerda que me encanta hablar contigo xd no desaparezcas de la nada."
+    },
+
+    {
+        titulo: "Lo raro que me tienes",
+        texto: "Ya no es solo un Te amo o Me encantas, ahora es algo más, algo indescriptible pero hermoso que siento por tí, es raro y lindo a la vez, me encanta sentir esto por tí."
+    },
+
+    {
         titulo: "Te amo muchísimo 💗",
         texto: "Te amo, Gaby, muchísimo más de lo que te puedas imaginar, cachetona."
     }
