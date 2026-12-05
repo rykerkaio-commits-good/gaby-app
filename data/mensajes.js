@@ -469,8 +469,17 @@ const mensajes = [
     },
 
     {
+        tipo: "normal",
+        fecha: null,
         titulo: "Lo mandona que a veces eres",
         texto: "Xd me encantaaaaaaaaaaaaaaas y disculpa que a veces no te haga caso xd o sí pero en un rato noouu, me gusta hablar contigo y ya es pura costumbre escribirte muchas cosas lindaaaaas o mostrarte cosas o mandarte reels xdxd, te amoooooooooooooooooooooooooooooooooo mandona, te amo mi reina hermosa."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Metirosa mentirosita",
+        texto: "Estoy muy seguro de que lo que tienes de gordita es mínimo y ni se nota capaz, tremenda cintura tienes, supongo que no me contaste la verdad por si te quería por tu cuerpo, pero ya sabes que NO soy así xd, me encantas porque me encantas, aunque seas complicada y enojona o caprichosa, me encantaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaas."
     },
 
     {
