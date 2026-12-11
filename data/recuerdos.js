@@ -277,6 +277,16 @@ const recuerdos = [
     },
 
     {
+        titulo: "Lo misteriosa que eres",
+        texto: "Aunque preferiría que no seas tan así y que me contaras todo xd, también es algo que te hace ser tú y la verdad me gusta jeje, es raro porque me gusta pero quisiera que fuera algo diferente xd, pero no sé, es algo lindo que te hace ser tú, me encantaaaaaaaa."
+    },
+
+    {
+        titulo: "Lo mala que a veces eres",
+        texto: "Xd aquí entra el Te amo y te odio jajajajajajaja, es que si odio cuando eres así pero también lo amoooooooooo, aunque me recuerda a cuando me dijiste que querías que yo fuera el Dominante y a este paso la dominante eres tú jajjajaja, en fin, me encantaaaaaaaaaaaaaaaaaaaaaaas mi amoor."
+    },
+
+    {
         titulo: "Te amo muchísimo 💗",
         texto: "Te amo, Gaby, muchísimo más de lo que te puedas imaginar, cachetona."
     }
