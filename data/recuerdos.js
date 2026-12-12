@@ -287,6 +287,126 @@ const recuerdos = [
     },
 
     {
+        titulo: "Tus costumbres xd",
+        texto: "No sé si tú te das cuenta de los patrones o costumbres que tienes, talvez algunos hábitos sean malos pero aún así me encanta la forma en que eres tú xd me super super mega mega encantaaaaa."
+    },
+
+    {
+        titulo: "La forma en que reaccionas",
+        texto: "Aunque ahora normalmente eres seca xd, pues aún así me gusta la forma en que reaccionas, espero que en persona no seas tan seca y seas más cariñosa jejeje, me encanta como eres y como reaccionas mi niña lindaaaaaaa."
+    },
+
+    {
+        titulo: "Cómo eres cuando estás cansada",
+        texto: "Aunque no es algo que me guste mucho porque te enojas rápido xd, aún así es algo que te hace ser tú y me gusta, me encantaaaaaas Gabyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy."
+    },
+
+    {
+        titulo: "Cómo eres cuando estás estresada",
+        texto: "Diría que eres la dominante cuando estás así jajajaja pero pues lo eres siempre mi reina, aunque no me gusta tanto que estés estresada, porque no deberías y porque me tratas algo feo xd aunque yo también te molesto a veces, aún así me sigues gustando y enamorando amoor."
+    },
+
+    {
+        titulo: "Cada día descubrir algo nuevo de tí",
+        texto: "Es algo que me encantaaa porque sé más de tí y te entiendo mejor, me pone feliz entender al amor de mi vida y es sea lo que sea que aprenda, es algo que te hace ser tú y eso me gusta muchooooo."
+    },
+
+    {
+        titulo: "Lo mandona que eres",
+        texto: "Aunque querías que yo fuera el dominante, en todo jejeje xd, pues al final no puedo resistirme a esa carita que tienes, pensar en cómo te ves cuando yo quiero algo y tú no pues no es algo que me ayude jajajajaja, siento que te ves re tierna enojada y no me puedo resistir a tus cachetes jeje, que lindaaa me encantaaas (y sí guardé mi foto fav jejejeje, no me regañes porfiiiis xd)."
+    },
+
+    {
+        titulo: "Hacer y escribir cosas para tu página",
+        texto: "Aunque no lo creas, haber hecho y seguir haciendo todo esto para tí me pone muy feliz y me encantaaaaaaaaaaaaaaaaaaa, me hace pensar en tí y en lo que he hecho mal para corregirlo y ser mejor para tí, o culpable por haberte fastidiado ahora 😿😿😿 no es mi intención mi amoor."
+    },
+
+    {
+        titulo: "Las cosas que todavía no conozco de tí",
+        texto: "Aunque es porque no me cuentas por X razón, y pienso y creo que sí deberías de contarme, es algo entre emocionante y misterioso jejeje que solo aumenta mi curiosidad y me hace pensar en tí, me encantaaaaaaaaaa jajajajajjaja es un sentimiento raro pero lindoooooooo, te amo mi amoor."
+    },
+
+    {
+        titulo: "Tus contradicciones jejeje (sí hay)",
+        texto: "Aunque son pocas y es porque de la nada cambiaste y ya no te gustan muchas cosas (Y me tienes que explicar YA eso), aún así me gusta jeje porque te puedo molestar de vez en cuando mi enojona hermosa xdxdxd, es extraño pero lindo."
+    },
+
+    {
+        titulo: "Molestarte xd",
+        texto: "Cuando te molesto con intención de molestarte de broma xdxd, son pocas las veces que lo he hecho porque pues te fastidio y yo no siento que te esté siendo fastidioso a propósito, pero cuando lo hago de broma me gusta jejejeje, lo sientoooo amoor jejejejeje."
+    },
+
+    {
+        titulo: "Tus propias opiniones",
+        texto: "Normalmente el que está en lo correcto siempre soy yo xd, por algo así como naturaleza xdxd es raro, pero me encanta de una forma rara que pues tú tengas la razón y que tus opiniones me ganen xdxd, es raro de explicar pero es algo que me gusta, eres mi otra mitad literal y metafóricamente."
+    },
+
+    {
+        titulo: "Que tengas tu propio mundo",
+        texto: "También es difícil de explicar xdxdxd, pero pues me gusta que tengas tu propia forma de ver las cosas, de hacerlas y de pensarlas, eres muy difente a mí y a muchas personas y me encanta que seas así, eres únicaaaaaaa y perfectaaaaaaaa mi amoor."
+    },
+
+    {
+        titulo: "Que seas diferente a mí",
+        texto: "Aunque sí tenemos cosas en común, tú eres muy diferente a mí y pues me encantaaaaaa xd, eres diferente y me haces ver, sentir y ver cosas que jamás había imaginado, te amo muchoooo y en serio me encanta lo diferente que eres, resaltas siempre y me super enamoras cada día más."
+    },
+
+    {
+        titulo: "Que no seas una copia de alguien más",
+        texto: "Aunque pues tu nombre es TUYO y no de ajá, y deberías de dejarme llamarte por ese nombre jejeje; me gusta que no seas la copia o proyección de alguien más, eres diferente, eres tú porque quieres ser tú y eso me encanta, me pone feliz porque sé que en el futuro seremos diferentes a nuestros padres, seremos mejores y estoy feliz por serlo contigo, te amo mi amoor."
+    },
+
+    {
+        titulo: "Las cosas que quiero aprender contigo",
+        texto: "Como manejar aunque yo ya sé pero te quiero enseñar unos trucos jejeje, o enseñarte a cocinar o a hablar inglés, hasta cosas como xd aprender a pues ajá, o a como no enojarte por bromear xdxdxd, muchas cosas en sí, pero me alegra que sean contigo, soy feliz contigo y jamás te cambiaría ni por un carro ni por alguien más y tampoco te cambiaría nada, eres perfecta tal y como eres mi amoor."
+    },
+
+    {
+        titulo: "La Gabyyyyy que conocía, la que conozco y la que quiero conocer",
+        texto: "Tu pasado me enamoró, tu presente me enloquece y tu futuro me emociona, seas como seas o pase el tiempo que pase, tú siempre me enamoras más y más, me encantas y sé que es la prueba de que lo que siento por tí es verdadero y puro, no es solo un amor más, es el amor más increíble y perfecto del mundo, te amooooooooooooooooooooooooooooooooo muchooooooooo mi amoor ."
+    },
+
+    {
+        titulo: "Que sigas siendo Esa persona jejeje",
+        texto: "A pesar de que ya somos novios y más, sigues siendo la persona que me pone nervioso, la Infinito/10, la que me pone tonto, la que me enamora, la que me enloquece, la chica más hermosa del mundo, la que me tiene loco de amor, la que me motiva, la que me pone feliz con solo ver, la persona que amo y mucho MUCHO más amoor, xd te amo mi reinaaaaa, te amooooooooo muchooooo, te amo te amo te amo te amo mi piernona preciosaaaaaaaaaaaa, cachetona bellaaaaaaaaaaaaaaaaa te amoooooo."
+    },
+
+    {
+        titulo: "Que estés adelantada a mí xd",
+        texto: "Y lo digo en serio, tu vas en 11vo Grado y el próximo año (2027) entras a la universidad, yo voy un año atrás, me falta el próximo año (2027) y luego ya entro a la universidad xd, te amoooooooo mi amoor, me encanta que seas más inteigente que yo xd, te amoooooooooo mi niñaaaa lindaaaaaa."
+    },
+
+    {
+        titulo: "El como me inspiras/motivas",
+        texto: "Solo vé esto, toda tu página la hice con poco conocimiento, en poco tiempo y pasando por un mal momento familiar, tú me motivas a ser mejor, a aprender más y saber como cuidarte mejor, tú eres lo mejor de mi vida mi amoor y si ves todo esto es porque eres una chica muy muy muy especial y mereces todo esto y más, espero en persona demostrártelo jejeje, te amoooooooooo Gabychita, gracias por ser la mejor conmigo, por ser tú, te amo."
+    },
+
+    {
+        titulo: "Lo especial que haces un día cualquiera",
+        texto: "A veces siento que mi día es una mrd, pero si estás tú, al menos una mínima parte del día, mi día se vuelve mucho mejor, tú haces que mis días sean lindos, gracias a tí mis días dejaron de ser tan aburridos y sin sentido, tú le das sentido a mi vida y te agradezco por ser tan tú siempre, me encantaaaaaaaaaaaaaaas."
+    },
+
+    {
+        titulo: "Tus sueños",
+        texto: "Aunque son algo complicados, sé que en un futuro no muy lejano los haré realidad, me encanta que seas tan tú xd eres increíble, maravillosa y quisiera ser parte de tus sueños también, algún día los cumpliré y es una promesa, te amo mi amoor."
+    },
+
+    {
+        titulo: "Las cosas que aún no hemos hecho xd",
+        texto: "Me emociona muchoooooooooooooooooooo muchooo muchísimo pensar en que pronto haremos muchas cosas juntos, como cocinar, jugar, besarnos xd, abrazarnos, manejar en una carrera jejeje, ver una serie o película juntos, hacerlo xdxdxd, bañarnos juntos, cantar juntos xdxdxd, dormir juntos xd, viajar, salir a pasear, hacer bobadas y muchas más cosas jjajajajajajjaa, ayyy me emocionooooooooooooooooooooooooo muchooooooooooooooo."
+    },
+
+    {
+        titulo: "Lo maravilosa que eres",
+        texto: "No tengo ni palabras ni una forma para describirte esto, es algo increíble que espero algún día poder explicarte lo que siento, solo sé que es lo más hermoso que he sentido en mi vida y también lo más hermoso que he visto en mi vida, eres fantástica mi amoor, me encantaaaaas."
+    },
+
+    {
+        titulo: "Las infinitas cosas que tienes jejeje",
+        texto: "Xd aunque me limité porque no tengo mucho tiempo jajajajaja, sí hay MUCHÍSIMAS cosas que aún tengo que decirte mi amoor, son demasiadas jajajaja, más de las que pensaba, eres perfectaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa mi amoor, eres increíbleeeeeeeeeeee, obviamente te voy a seguir escribiendo cosas con el tiempo xd pero por ahora está bien hasta aquí jejejeje o capaz no jejejejeje, te amoo Gabychita."
+    },
+
+    {
         titulo: "Te amo muchísimo 💗",
         texto: "Te amo, Gaby, muchísimo más de lo que te puedas imaginar, cachetona."
     }

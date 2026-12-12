@@ -485,6 +485,237 @@ const mensajes = [
     {
         tipo: "normal",
         fecha: null,
+        titulo: "Mi mente funciona contigo y para tí xdxd",
+        texto: "Normalmente estoy haciendo cualquier cosa y mi mente está como concentrada pero a la vez te tiene a tí en segundo plano, pienso en tí y pues xd me gusta, siempre estoy pendiente de tí, aunque no es que esté super obsesionado malo y así, solo pienso en tí y en si estarás bien o cosas así jejeje, te amooooo xd."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "NO es ser fastidioso, es interés por tí",
+        texto: "A veces pienso que crees que estoy siendo fastidioso pero pues yo siento que es el interés y la importancia que te tengo, me importa saber si estás bien o qué estás haciendo, si pasa algo o solo te sientes mal; talvez tu ex no era así y por eso vez o sientes que soy fastidioso, pero no es esa mi intención mi amoor, tú sabes que no; disculpa si a veces te escribo cuando esás ocupada, es que me preocupo por tí y no de mala forma pues xd, me importas mucho mi amoor."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "No olvides esto amoor 💙",
+        texto: "No importa si hoy hiciste muchas cosas, pocas cosas o si sientes que no hiciste nada importante, sigues siendo alguien increíble. No tienes que conseguir algo extraordinario todos los días para que esté orgulloso de ti, ¿¿¿¿¿¿¿¿¿¿entendido, reina hermosa?????????? xd."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Quiero saber qué piensas xd",
+        texto: "A veces te pregunto cosas solo porque nada más quiero saber tu opinión jajajaja; me gusta conocer cómo piensas, qué elegirías y qué harías en diferentes situaciones. Aunque no estemos de acuerdo, siempre me interesa conocer tu punto de vista, mi amoor."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "En realidad lo que quiero es que jjejeje",
+        texto: "Conocer todas esas cosas que todavía no me has contado, descubrir más de tus gustos, escuchar tus historias y saber qué cosas te hacen feliz; no quiero dejar de aprender sobre ti, porque todavía hay muchísimo de tí Gabyyyyyyyyyy que quiero conocer jeje, solo no seas tan misteriosa mi amoor xd."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Xd vas a tener que comer mucha comida",
+        texto: "Cuando vengas a mi país o yo vaya al tuyo, vas a tener que comer muuuuchaaaaas cosas jejeje, quiero cocinarte tantas pero tantas cosas que no voy a tener tiempo de cocinarte todo xd, al menos los helados y el sushi sípi pero espero tengas buen apetito para todas las delicias que te voy a cocinar, también necesito tu opinión xdxdxd."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "Aún debo de mejorar",
+        texto: "Me superaste en Clash Royale, te diría mala jeje pero en realidad eres muy buena, tengo que practicar jejejeje y talvez ganarte, eres mi rival además de mi novia y prometida, xd y quiero estar a tú nivel también xdxdxd."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+
+    {
+        tipo: "normal",
+        fecha: null,
+        titulo: "",
+        texto: "."
+    },
+    
+    {
+        tipo: "normal",
+        fecha: null,
         titulo: "Solo porque sí 💙",
         texto: "No necesitas hacer algo muy exagerado para que me gustes, literalmente tu existencia es perfecta y nada ni nadie logrará ser tan importante en mi vida como lo eres tú."
     }
