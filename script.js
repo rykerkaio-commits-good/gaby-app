@@ -85,9 +85,9 @@ function openMode(mode) {
         MENSAJE DE LA NOCHE
     */
 
-   if (mode === "night") {
+if (mode === "night") {
 
-    mostrarMensaje();
+    abrirMensajes();
 
 }
 
@@ -430,13 +430,12 @@ function mostrarHistoria(index) {
 // MOSTRAR MENSAJE
 // ==========================================
 
-// Clave para guardar el recorrido en el navegador.
 const CLAVE_HISTORIAL_MENSAJES = "gabyApp_historialMensajes";
 
-// Historial y posición actual.
 let recorridoMensajes = null;
 
-// Mezclar una lista aleatoriamente.
+
+// Mezclar mensajes aleatoriamente.
 function mezclarMensajes(lista) {
     const resultado = [...lista];
 
@@ -450,6 +449,7 @@ function mezclarMensajes(lista) {
     return resultado;
 }
 
+
 // Guardar el recorrido.
 function guardarRecorridoMensajes() {
     try {
@@ -461,6 +461,7 @@ function guardarRecorridoMensajes() {
         console.warn("No se pudo guardar el historial de mensajes.");
     }
 }
+
 
 // Cargar el recorrido guardado.
 function cargarRecorridoMensajes() {
@@ -475,6 +476,7 @@ function cargarRecorridoMensajes() {
         return null;
     }
 }
+
 
 // Obtener los mensajes disponibles.
 function obtenerMensajesDisponibles() {
@@ -509,14 +511,15 @@ function obtenerMensajesDisponibles() {
         );
 }
 
+
 // Crear un recorrido nuevo.
 function crearRecorridoMensajes(disponibles) {
     const orden = mezclarMensajes(
         disponibles.map(item => item.indice)
     );
 
-    // Evitar que el primer mensaje del nuevo ciclo
-    // sea igual al último del ciclo anterior.
+    // Evitar repetir inmediatamente el último mensaje
+    // del recorrido anterior, si hay más de uno.
     if (
         recorridoMensajes &&
         orden.length > 1 &&
@@ -537,6 +540,7 @@ function crearRecorridoMensajes(disponibles) {
     guardarRecorridoMensajes();
 }
 
+
 // Preparar o recuperar el recorrido.
 function prepararRecorridoMensajes(disponibles) {
     const firmaActual = disponibles
@@ -551,6 +555,7 @@ function prepararRecorridoMensajes(disponibles) {
         guardado.firma === firmaActual &&
         Array.isArray(guardado.orden) &&
         guardado.orden.length === disponibles.length &&
+        new Set(guardado.orden).size === disponibles.length &&
         guardado.orden.every(indice =>
             disponibles.some(item => item.indice === indice)
         ) &&
@@ -565,6 +570,18 @@ function prepararRecorridoMensajes(disponibles) {
         crearRecorridoMensajes(disponibles);
     }
 }
+
+
+// Abrir la sección sin avanzar el mensaje.
+function abrirMensajes() {
+    const disponibles = obtenerMensajesDisponibles();
+
+    if (disponibles.length === 0) return;
+
+    prepararRecorridoMensajes(disponibles);
+    renderizarMensaje();
+}
+
 
 // Mostrar el mensaje actual.
 function renderizarMensaje() {
@@ -585,21 +602,32 @@ function renderizarMensaje() {
 
     document.getElementById("modal-body").innerHTML = `
 
-        <p>${mensaje.texto}</p>
+        <div class="message-display">
 
-        <br>
+            <div class="message-text">
+                <p>${mensaje.texto}</p>
+            </div>
 
-        <button
-            class="content-option"
-            onclick="mostrarMensaje()"
-        >
-            💙 Dime otra cosa
-        </button>
+            <button
+                class="content-option message-next-button"
+                onclick="mostrarMensaje()"
+            >
+                💙 Dime otra cosa
+            </button>
+
+            <div class="message-swipe-hint">
+                <span>←</span>
+                <span>Desliza o arrastra para descubrir</span>
+                <span>→</span>
+            </div>
+
+        </div>
 
     `;
 
     guardarRecorridoMensajes();
 }
+
 
 // Avanzar al siguiente mensaje.
 function mostrarMensaje() {
@@ -607,17 +635,12 @@ function mostrarMensaje() {
 
     if (disponibles.length === 0) return;
 
-    if (!recorridoMensajes) {
-        prepararRecorridoMensajes(disponibles);
-        renderizarMensaje();
-        return;
-    }
-
     const firmaActual = disponibles
         .map(item => item.indice)
         .join(",");
 
     if (
+        !recorridoMensajes ||
         recorridoMensajes.firma !== firmaActual ||
         recorridoMensajes.fecha !== new Date().toDateString()
     ) {
@@ -626,20 +649,20 @@ function mostrarMensaje() {
         return;
     }
 
-    // Si todavía quedan mensajes en el recorrido,
-    // recuperar el siguiente que ya estaba preparado.
     if (
         recorridoMensajes.posicion <
         recorridoMensajes.orden.length - 1
     ) {
         recorridoMensajes.posicion++;
     } else {
-        // Si ya aparecieron todos, comenzar otro ciclo.
+        // Todos los mensajes ya aparecieron.
+        // Comenzar un nuevo recorrido aleatorio.
         crearRecorridoMensajes(disponibles);
     }
 
     renderizarMensaje();
 }
+
 
 // Regresar al mensaje anterior.
 function mensajeAnterior() {
@@ -651,7 +674,8 @@ function mensajeAnterior() {
     }
 }
 
-// Detectar deslizamientos.
+
+// Detectar gestos con mouse y pantalla táctil.
 function activarDeslizamientoMensajes() {
     const zona = document.getElementById("modal-body");
 
@@ -661,15 +685,27 @@ function activarDeslizamientoMensajes() {
 
     let inicioX = 0;
     let inicioY = 0;
+    let arrastrando = false;
+    let tocando = false;
+
+    // --------------------------
+    // PANTALLA TÁCTIL
+    // --------------------------
 
     zona.addEventListener("touchstart", evento => {
+        if (!evento.target.closest(".message-display")) return;
+        if (evento.target.closest("button")) return;
+
         inicioX = evento.changedTouches[0].screenX;
         inicioY = evento.changedTouches[0].screenY;
+        tocando = true;
+
     }, { passive: true });
 
     zona.addEventListener("touchend", evento => {
-        // No activar el gesto al tocar un botón.
-        if (evento.target.closest("button")) return;
+        if (!tocando) return;
+
+        tocando = false;
 
         const finalX = evento.changedTouches[0].screenX;
         const finalY = evento.changedTouches[0].screenY;
@@ -677,7 +713,6 @@ function activarDeslizamientoMensajes() {
         const diferenciaX = finalX - inicioX;
         const diferenciaY = finalY - inicioY;
 
-        // Ignorar movimientos pequeños o verticales.
         if (
             Math.abs(diferenciaX) < 50 ||
             Math.abs(diferenciaX) < Math.abs(diferenciaY)
@@ -692,11 +727,51 @@ function activarDeslizamientoMensajes() {
         }
 
     }, { passive: true });
+
+
+    // --------------------------
+    // MOUSE
+    // --------------------------
+
+    zona.addEventListener("mousedown", evento => {
+        if (evento.button !== 0) return;
+        if (!evento.target.closest(".message-display")) return;
+        if (evento.target.closest("button")) return;
+
+        inicioX = evento.clientX;
+        inicioY = evento.clientY;
+        arrastrando = true;
+
+        zona.classList.add("message-dragging");
+    });
+
+    document.addEventListener("mouseup", evento => {
+        if (!arrastrando) return;
+
+        arrastrando = false;
+        zona.classList.remove("message-dragging");
+
+        const diferenciaX = evento.clientX - inicioX;
+        const diferenciaY = evento.clientY - inicioY;
+
+        if (
+            Math.abs(diferenciaX) < 65 ||
+            Math.abs(diferenciaX) < Math.abs(diferenciaY)
+        ) {
+            return;
+        }
+
+        if (diferenciaX < 0) {
+            mostrarMensaje();
+        } else {
+            mensajeAnterior();
+        }
+    });
 }
+
 
 // Activar los gestos una sola vez.
 activarDeslizamientoMensajes();
-
 
 
 /* =========================

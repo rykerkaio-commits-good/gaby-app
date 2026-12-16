@@ -2551,3 +2551,116 @@ body[data-celebracion="graduacion"] .welcome-label::after {
     line-height: 1.7;
     text-shadow: 0 0 12px rgba(199, 184, 255, 0.3);
 }
+
+/* =========================
+   MENSAJES ALEATORIOS
+========================= */
+
+.message-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    animation: messageAppear 0.35s ease;
+    cursor: grab;
+}
+
+.message-text {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid rgba(155, 145, 255, 0.22);
+    border-radius: 18px;
+    background: linear-gradient(
+        145deg,
+        rgba(104, 91, 190, 0.13),
+        rgba(66, 91, 160, 0.12)
+    );
+    box-shadow: 0 8px 24px rgba(10, 8, 35, 0.12);
+    line-height: 1.75;
+    text-align: center;
+    user-select: none;
+}
+
+.message-text p {
+    margin: 0;
+}
+
+#modal-body.message-dragging {
+    cursor: grabbing;
+    user-select: none;
+}
+
+.message-next-button {
+    width: 100%;
+    max-width: 300px;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.message-next-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(112, 102, 220, 0.2);
+}
+
+.message-swipe-hint {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 15px;
+    border: 1px solid rgba(155, 145, 255, 0.16);
+    border-radius: 30px;
+    background: rgba(100, 95, 160, 0.09);
+    color: rgba(210, 210, 240, 0.75);
+    font-size: 0.78rem;
+    text-align: center;
+}
+
+.message-swipe-hint span:first-child,
+.message-swipe-hint span:last-child {
+    color: #a9a4ff;
+    font-size: 1rem;
+    animation: messageArrow 1.5s ease-in-out infinite;
+}
+
+.message-swipe-hint span:last-child {
+    animation-delay: 0.75s;
+}
+
+@keyframes messageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes messageArrow {
+    0%, 100% {
+        transform: translateX(0);
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: translateX(3px);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .message-display,
+    .message-swipe-hint span {
+        animation: none;
+    }
+
+    .message-next-button {
+        transition: none;
+    }
+}
