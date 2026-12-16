@@ -407,6 +407,11 @@ const recuerdos = [
     },
 
     {
+        titulo: "Hasta como me regañas",
+        texto: "Xd no sé porqueeee pero pues también es algo que me gusta, me imagino cómo te verás y pues xd solo me enamoro más y más y más, perdón por molestarte o no expresarme bien a veces, pero aún así me gustaaaaaaaaas xd hasta cuando me regañas, es raro pero pues me encantas jejeje."
+    },
+
+    {
         titulo: "Te amo muchísimo 💗",
         texto: "Te amo, Gaby, muchísimo más de lo que te puedas imaginar, cachetona."
     }

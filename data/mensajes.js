@@ -534,22 +534,22 @@ const mensajes = [
     {
         tipo: "normal",
         fecha: null,
-        titulo: "",
-        texto: "."
+        titulo: "Xd amoor quiero maaaaaaaaaaaaaas",
+        texto: "Mi amoor, perdón por volver a decírtelo y perdón por la tontería que dije la vez pasada, aunque tú dijiste eso jeje, pero QUIEROOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO maás fotos tuyaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaas por favor mi amoor, quiero más, sin las llamadas, es lo más cerca que tengo a estar contigo, por favooooor mi amoor te lo ruuuuuuuuuuuueeeeeeeeegoooooooooooooooooooooooo."
     },
 
     {
         tipo: "normal",
         fecha: null,
-        titulo: "",
-        texto: "."
+        titulo: "Amoor xd a veces tengo ganas",
+        texto: "No sé, mis hormonas a mi edad son una mrd y xd de verdad investigué, a veces si quisiera tu fototta, para calmarme, Xd o yo que sé xd, a veces cuando estoy así me pongo a pensar si me mandarías una foto en tanga????? xd no sé que pensar y soy tonto cuando estoy así, pero pues ya viendo bien xd sí me da curiosidad; porque técnicamente no tiene nada de malo que te vea, soy yo xd, somos novios, está bien y más porque somos más que novios y seremos aún más, xd me da curiosidad amoor jajajajajajajaja, no sé, quiero verte xd pero tú no me dejas y pues nimodo, tú mandas mi amooooooor y respetaré tu desición, te amoooooooooooooooooooooooo."
     },
 
     {
         tipo: "normal",
         fecha: null,
-        titulo: "",
-        texto: "."
+        titulo: "Xd déjame mandarte ropa",
+        texto: "No sabes cuántas ganas tengo de mandarte ropaaaaaaaaaaaaaa, hay tantas cosas lindas que podrías usaaaaaar, tanta ropa que te querdaría bien mi piernona hermosa, tantos vestidos, pantalones, shorts, tops, blusas, camisones, brasieres jajajaja, tangas de hello kitty xd, algunas lencerías jeje, suéteres y muchas muchas muchas cosas más, tanto que hay y no me dejas, mala te amoooo."
     },
 
     {
